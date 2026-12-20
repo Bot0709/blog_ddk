@@ -1,0 +1,491 @@
+/* JoJo Part 4: Diamond is Unbreakable — Vàng Morioh, Xanh ngọc, Tím-Hồng Crazy Diamond */
+:root {
+    --morioh-yellow: #ffd43b;
+    --morioh-gold: #f59f00;
+    --morioh-teal: #0ca678;
+    --morioh-blue: #1c7ed6;
+    --crazy-pink: #e64980;
+    --crazy-purple: #7950f2;
+    --ink: #111827;
+    --muted: #475569;
+    --paper: #fffdf5;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Space Grotesk", "Segoe UI", sans-serif;
+    background:
+        radial-gradient(circle at 12% 10%, rgba(255, 212, 59, 0.45), transparent 36%),
+        radial-gradient(circle at 88% 18%, rgba(28, 126, 214, 0.22), transparent 38%),
+        repeating-linear-gradient(
+            -45deg,
+            #fff9db 0px,
+            #fff9db 18px,
+            #f3faf7 18px,
+            #f3faf7 36px
+        );
+    color: var(--ink);
+    line-height: 1.65;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Chữ manga nổi trang trí */
+.jojo-kanji {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 700;
+    user-select: none;
+}
+
+.jojo-kanji span {
+    position: fixed;
+    opacity: 0.14;
+    color: var(--crazy-purple);
+    text-shadow: 2px 2px 0 var(--morioh-yellow);
+}
+
+.k1 { top: 24%; left: 3%; font-size: 36px; transform: rotate(-14deg); animation: kanjiFloat 5s ease-in-out infinite; }
+.k2 { top: 62%; right: 4%; font-size: 32px; color: var(--morioh-blue); transform: rotate(12deg); animation: kanjiFloat 6s ease-in-out 1.5s infinite; }
+.k3 { top: 14%; right: 12%; font-size: 48px; color: var(--crazy-pink); animation: kanjiFloat 4s ease-in-out infinite; }
+
+@keyframes kanjiFloat {
+    0%, 100% { transform: translateY(0) rotate(-8deg); }
+    50% { transform: translateY(-10px) rotate(6deg); }
+}
+
+/* Header Part 4 */
+.hero {
+    position: relative;
+    z-index: 1;
+    background: linear-gradient(125deg, #1c7ed6 0%, #0ca678 48%, #ffd43b 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 46px 20px 24px;
+    border-bottom: 5px solid var(--ink);
+    box-shadow: 0 10px 0 rgba(17, 24, 39, 0.16);
+}
+
+.hero-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.badge {
+    display: inline-block;
+    background: var(--crazy-pink);
+    color: #ffffff;
+    border: 2.5px solid var(--ink);
+    padding: 5px 16px;
+    border-radius: 6px;
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    box-shadow: 4px 4px 0 var(--ink);
+    margin-bottom: 14px;
+}
+
+.hero h1 {
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 33px;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-shadow: 3px 3px 0 var(--ink);
+    margin-bottom: 8px;
+}
+
+.slogan {
+    font-style: italic;
+    color: #fffdf5;
+    text-shadow: 1px 1px 0 var(--ink);
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+nav a {
+    color: var(--ink);
+    text-decoration: none;
+    background: var(--morioh-yellow);
+    border: 2.5px solid var(--ink);
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    box-shadow: 4px 4px 0 var(--ink);
+    transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+nav a:hover {
+    background: var(--crazy-pink);
+    color: #ffffff;
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 var(--ink);
+}
+
+.manga-strip {
+    margin-top: 20px;
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 15px;
+    letter-spacing: 0.5em;
+    color: var(--ink);
+    background: var(--morioh-yellow);
+    display: inline-block;
+    padding: 2px 18px;
+    border: 2px solid var(--ink);
+}
+
+/* Bố cục 2 cột */
+.container {
+    position: relative;
+    z-index: 1;
+    max-width: 1120px;
+    margin: 30px auto;
+    padding: 0 18px;
+    display: grid;
+    grid-template-columns: minmax(0, 2.2fr) minmax(255px, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+.card {
+    background: var(--paper);
+    padding: 26px;
+    margin-bottom: 22px;
+    border-radius: 14px;
+    border: 3px solid var(--ink);
+    box-shadow: 7px 7px 0 var(--morioh-yellow);
+}
+
+h2 {
+    font-family: "Chakra Petch", sans-serif;
+    color: var(--ink);
+    background: linear-gradient(90deg, rgba(255, 212, 59, 0.55), transparent);
+    border-left: 6px solid var(--crazy-pink);
+    padding: 6px 12px;
+    margin-bottom: 16px;
+    font-size: 22px;
+    text-transform: uppercase;
+}
+
+h3 {
+    font-family: "Chakra Petch", sans-serif;
+    color: var(--morioh-blue);
+    margin: 14px 0 8px;
+    font-size: 17px;
+}
+
+/* Ảnh & liên kết */
+.image-box {
+    text-align: center;
+    margin: 16px 0;
+}
+
+.image-box img {
+    width: 100%;
+    border-radius: 10px;
+    border: 3px solid var(--ink);
+    box-shadow: 5px 5px 0 var(--morioh-teal);
+}
+
+.caption, .note {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 6px;
+}
+
+.ext-link {
+    color: var(--crazy-pink);
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 2px solid var(--crazy-pink);
+}
+
+.ext-link:hover {
+    color: var(--morioh-blue);
+    border-color: var(--morioh-blue);
+}
+
+/* Danh sách */
+.list-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 14px;
+}
+
+ul, ol {
+    margin-left: 22px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/* Bảng */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    border: 2.5px solid var(--ink);
+}
+
+th, td {
+    border: 2px solid var(--ink);
+    padding: 11px;
+    text-align: center;
+}
+
+th {
+    background: var(--crazy-purple);
+    color: #ffffff;
+    font-family: "Chakra Petch", sans-serif;
+    text-transform: uppercase;
+}
+
+tr:nth-child(even) {
+    background-color: #e7f5ff;
+}
+
+/* Audio, Video, Iframe */
+.media-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 14px;
+}
+
+.media-item {
+    background: #f3faf7;
+    border: 2.5px solid var(--ink);
+    border-radius: 10px;
+    padding: 14px;
+}
+
+audio, video, iframe {
+    width: 100%;
+    margin-top: 8px;
+    border-radius: 8px;
+}
+
+video {
+    height: 190px;
+    background: #111827;
+}
+
+iframe {
+    height: 270px;
+    border: 3px solid var(--ink);
+}
+
+/* Biểu mẫu */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+label {
+    display: block;
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 700;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    color: var(--ink);
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 11px 12px;
+    border: 2.5px solid var(--ink);
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    background-color: #ffffff;
+    color: var(--ink);
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    box-shadow: 4px 4px 0 var(--morioh-blue);
+}
+
+button {
+    margin-top: 16px;
+    padding: 13px;
+    background: var(--crazy-pink);
+    color: #ffffff;
+    border: 3px solid var(--ink);
+    border-radius: 10px;
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 5px 5px 0 var(--ink);
+    transition: transform 0.15s ease;
+}
+
+button:hover {
+    background: var(--morioh-blue);
+    transform: translate(-2px, -2px);
+}
+
+/* Cột phụ */
+.side-col {
+    position: sticky;
+    top: 20px;
+}
+
+.profile-card {
+    text-align: center;
+}
+
+.avatar-circle {
+    width: 78px;
+    height: 78px;
+    margin: 0 auto 10px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, var(--morioh-yellow), var(--crazy-pink));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 38px;
+    border: 3px solid var(--ink);
+    box-shadow: 4px 4px 0 var(--ink);
+}
+
+.quick-links {
+    list-style: none;
+    margin-left: 0;
+}
+
+.quick-links li {
+    margin-bottom: 8px;
+}
+
+.quick-links a {
+    display: block;
+    text-decoration: none;
+    color: var(--ink);
+    background: #fff9db;
+    border: 2px solid var(--ink);
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.quick-links a:hover {
+    background: var(--morioh-yellow);
+    transform: translateX(3px);
+}
+
+.quote-card {
+    background: linear-gradient(135deg, #e7f5ff, #f3f0ff);
+    font-style: italic;
+}
+
+footer {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    background: var(--ink);
+    color: var(--morioh-yellow);
+    border-top: 4px solid var(--crazy-pink);
+    padding: 18px;
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 14px;
+}
+
+/* Animation Crazy Diamond ló đầu góc dưới bên trái */
+.jojo-peeker {
+    position: fixed;
+    left: 24px;
+    bottom: -8px;
+    width: 132px;
+    z-index: 999;
+    cursor: pointer;
+    transform: translateY(88px);
+    animation: jojoPeek 9.5s ease-in-out infinite;
+}
+
+.jojo-peeker:hover {
+    animation-play-state: paused;
+    transform: translateY(6px);
+}
+
+.jojo-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    filter: drop-shadow(4px 4px 0 var(--ink));
+}
+
+.jojo-bubble {
+    position: absolute;
+    top: -34px;
+    left: 8px;
+    background: var(--morioh-yellow);
+    color: var(--ink);
+    border: 2.5px solid var(--ink);
+    border-radius: 8px;
+    padding: 3px 10px;
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+    opacity: 0;
+    transform: translateY(8px) scale(0.9);
+    animation: jojoBubble 9.5s ease-in-out infinite;
+    box-shadow: 3px 3px 0 var(--ink);
+}
+
+.jojo-peeker:hover .jojo-bubble {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    animation-play-state: paused;
+}
+
+@keyframes jojoPeek {
+    0%, 54% { transform: translateY(88px); }
+    63%, 82% { transform: translateY(6px); }
+    86% { transform: translateY(14px); }
+    92%, 100% { transform: translateY(88px); }
+}
+
+@keyframes jojoBubble {
+    0%, 61% { opacity: 0; transform: translateY(8px) scale(0.9); }
+    67%, 81% { opacity: 1; transform: translateY(0) scale(1); }
+    86%, 100% { opacity: 0; transform: translateY(8px) scale(0.9); }
+}
+
+/* Responsive */
+@media (max-width: 860px) {
+    .container { grid-template-columns: 1fr; }
+    .side-col { position: static; }
+    .list-grid, .media-grid, .form-row { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 26px; }
+    .jojo-peeker { left: 10px; width: 106px; }
+}
